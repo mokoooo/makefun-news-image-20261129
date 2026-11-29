@@ -1,8 +1,8 @@
 # The World in One Day — Sunday 29 November 2026
 
-[![news-image-20261129](https://make.fun/api/badge/news-image-20261129)](https://make.fun/c/news-image-20261129/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
-[![rank](https://make.fun/api/badge/news-image-20261129/rank)](https://make.fun/c/news-image-20261129/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
-[![reward](https://make.fun/api/badge/news-image-20261129/reward)](https://make.fun/c/news-image-20261129/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/mokoooo/makefun-news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/mokoooo/makefun-news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 A one-page newspaper summing up Sunday 29 November 2026: Spain votes in a
 snap general election, Taiwan delivers a split election verdict and votes to
