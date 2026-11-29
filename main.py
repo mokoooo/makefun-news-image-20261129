@@ -94,6 +94,10 @@ def main():
 
     try:
         fd, tmp_path = tempfile.mkstemp(prefix=".entry-", dir=out_dir)
+        # mkstemp creates the file mode 0600; the grader reads the output
+        # as a different user, so make it world-readable before the
+        # atomic replace publishes it as entry.png.
+        os.fchmod(fd, 0o644)
         try:
             try:
                 handle = os.fdopen(fd, "wb")
